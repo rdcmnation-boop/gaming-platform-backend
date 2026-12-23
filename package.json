@@ -1,6 +1,7 @@
 {
   "name": "jarvis-gaming-backend",
   "version": "1.0.0",
+  "license": "UNLICENSED",
   "description": "Jarvis AI Gaming Backend - Pac-Man with AI Agents",
   "main": "src/index.js",
   "type": "module",
